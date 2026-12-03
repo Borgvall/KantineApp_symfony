@@ -213,7 +213,7 @@ class Costumer
 
     public function setMeasure(?string $Measure): static
     {
-      $this->Department = trim(strtoupper($Measure));
+      $this->Measure = trim(strtoupper($Measure));
 
       return $this;
     }
