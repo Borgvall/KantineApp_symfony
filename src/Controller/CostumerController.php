@@ -120,7 +120,6 @@ final class CostumerController extends AbstractFOSRestController
         return false;
     }
 
-    # TODO Does this need to be extended for the measure?
     #[IsGranted('ROLE_ADMIN_COSTUMER_CREATE')]
     #[Route('/add_users', name: 'upload_users')]
     public function uploadUsers(Request $request): Response
