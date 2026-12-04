@@ -61,6 +61,8 @@ class CostumerRepository extends ServiceEntityRepository
             return "lastname";
         else if ($cleanKey == "department")
             return "Department";
+        else if ($cleanKey == "measure")
+            return "Measure";
         else if ($cleanKey == "enddate")
             return "enddate";
         else
