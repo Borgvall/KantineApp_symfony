@@ -54,6 +54,7 @@ class Costumer
       "Tempus" => "TEMPUS",
       "Opus" => "OPUS",
       "Provida" => "PROVIDA",
+      "" =>  "",  # Empty measure for unknown cases
     ];
 
     #[ORM\Id]
@@ -126,8 +127,8 @@ class Costumer
     private ?string $Department = null;
 
     #[Choice(choices: Costumer::MEASURE, message: '{{ value }} not a valid measure. Possible measures: {{ choices }}')]
-    #[ORM\Column(length: 255, nullable: true)]
-    private ?string $Measure = null;
+    #[ORM\Column(length: 255, nullable: false, options: ['default' => ''])]
+    private string $Measure = "";
 
     public function __tostring()
     {
@@ -199,19 +200,19 @@ class Costumer
         return $this->Department;
     }
 
-    public function setDepartment(?string $Department): static
+    public function setDepartment(string $Department): static
     {
         $this->Department = trim(strtoupper($Department));
 
         return $this;
     }
 
-    public function getMeasure(): ?string
+    public function getMeasure(): string
     {
       return $this->Measure;
     }
 
-    public function setMeasure(?string $Measure): static
+    public function setMeasure(string $Measure): static
     {
       $this->Measure = trim(strtoupper($Measure));
 
