@@ -171,6 +171,7 @@ final class TimeEntryAdmin extends AbstractAdmin
         $filter->add('user.Measure', ChoiceFilter::class, [
             'field_type' => ChoiceType::class,
             'field_options' => [
+                'multiple' => true,
                 'choices' => Costumer::MEASURE
             ]
         ]);

@@ -60,6 +60,7 @@ final class CostumerAdmin extends AbstractAdmin
             ->add('Measure', ChoiceFilter::class, [
                 'field_type' => ChoiceType::class,
                 'field_options' => [
+                    'multiple' => true,
                     'choices' => Costumer::MEASURE
                 ]
             ])
