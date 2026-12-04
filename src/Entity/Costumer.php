@@ -127,7 +127,7 @@ class Costumer
     private ?string $Department = null;
 
     #[Choice(choices: Costumer::MEASURE, message: '{{ value }} not a valid measure. Possible measures: {{ choices }}')]
-    #[ORM\Column(length: 255, nullable: false, options: ['default' => ''])]
+    #[ORM\Column(length: 255, options: ['default' => ''])]
     private string $Measure = "";
 
     public function __tostring()
