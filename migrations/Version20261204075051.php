@@ -10,17 +10,17 @@ use Doctrine\Migrations\AbstractMigration;
 /**
  * Auto-generated Migration: Please modify to your needs!
  */
-final class Version20261203130641 extends AbstractMigration
+final class Version20261204075051 extends AbstractMigration
 {
     public function getDescription(): string
     {
-        return 'Extend the customer entity by their measure.';
+        return '';
     }
 
     public function up(Schema $schema): void
     {
         // this up() migration is auto-generated, please modify it to your needs
-        $this->addSql('ALTER TABLE Costumer ADD Measure VARCHAR(255) DEFAULT NULL');
+        $this->addSql('ALTER TABLE Costumer ADD Measure VARCHAR(255) DEFAULT \'\' NOT NULL');
     }
 
     public function down(Schema $schema): void
